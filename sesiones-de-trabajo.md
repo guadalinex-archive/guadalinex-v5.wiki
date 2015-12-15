@@ -1,23 +1,23 @@
 #### Sesiones de trabajo
 
-  * **[[programa-medios_de_distribucion| Medios de distribución ]]**
+  * **[[Medios de distribución  | programa-medios_de_distribucion]]**
 
-  * **[[programa-compatibilidad_con_hardware_nuevo|Compatibilidad con hardware nuevo]]**
+  * **[[Compatibilidad con hardware nuevo|programa-compatibilidad_con_hardware_nuevo]]**
 
-  * **[[programa-percepcion_de_la_comunidad_de_guadalinex_v4|Percepción de la comunidad de Guadalinex v4]]**
+  * **[[Percepción de la comunidad de Guadalinex v4|programa-percepcion_de_la_comunidad_de_guadalinex_v4]]**
 
-  * **[[programa-accesibilidad|Accesibilidad]]**
+  * **[[Accesibilidad|programa-accesibilidad]]**
 
-  * **[[programa-migrando_a_guadalinex|Migrando a Guadalinex]]**
+  * **[[Migrando a Guadalinex|programa-migrando_a_guadalinex]]**
 
-  * **[[programa-comunidad|Comunidad]]**
+  * **[[Comunidad|programa-comunidad]]**
 
-  * **[[programa-instalador|Instalador]]**
+  * **[[Instalador|programa-instalador]]**
 
-  * **[[programa-derivacion_de_ubuntu|Derivación de Ubuntu]]**
+  * **[[Derivación de Ubuntu|programa-derivacion_de_ubuntu]]**
 
-  * **[[programa-derivacion_de_guadalinex|Derivación de Guadalinex]]**
+  * **[[Derivación de Guadalinex|programa-derivacion_de_guadalinex]]**
 
-  * **[[programa-seleccion_de_aplicaciones|Selección de aplicaciones]]**
+  * **[[Selección de aplicaciones|programa-seleccion_de_aplicaciones]]**
 
-  * **[[programa-mini|Mini]]**
+  * **[[Mini|programa-mini]]**
