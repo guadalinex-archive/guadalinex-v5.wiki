@@ -10,7 +10,7 @@ Esta sección pretende dar las pistas que guiarán estas sesiones y las herramie
 
 ## Sesiones de trabajo
 
-Las [[programa| sesiones de trabajo]] tendrán un formato de mesa redonda en la que se debatirán las cuestiones recogidas en el orden del día, así como los temas de interés que surjan en torno a este punto de partida.
+Las [[sesiones de trabajo]] tendrán un formato de mesa redonda en la que se debatirán las cuestiones recogidas en el orden del día, así como los temas de interés que surjan en torno a este punto de partida.
 
 Dada la brevedad de las sesiones (2 h), y la cantidad de temas a tratar, se hace necesaria la figura de un moderador en cada mesa de trabajo. La principal tarea de este rol será, por un lado, tratar de encauzar el debate sobre la temática principal de la sesión para obtener el máximo provecho. Por otro lado, el moderador será responsable de recopilar toda la información recogida en la sesión y, posteriormente, trasvasarla al wiki del proyecto.
 
