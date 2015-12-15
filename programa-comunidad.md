@@ -6,7 +6,7 @@
     * ¿Cómo puede acercarse más a la comunidad?
     * Herramientas que permiten compartir conocimiento dentro de la comunidad: foros, guadapedia ¿son suficientes?
     * Iniciativas de usuarios (blogs, recetas) ¿Deberían fomentarse más? ¿de qué manera?.
-    * ¿Se debería dar cabida a desarrollos "extraoficiales" al estilo de los [[https://help.launchpad.net/PPAQuickStart|PPA de Ubuntu]]?, ¿de qué forma?.
+    * ¿Se debería dar cabida a desarrollos "extraoficiales" al estilo de los [PPA de Ubuntu](https://help.launchpad.net/PPAQuickStart)?, ¿de qué forma?.
   * **Conclusiones**
 
 ## Sensación global de comunidad 
