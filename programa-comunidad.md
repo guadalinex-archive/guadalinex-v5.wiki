@@ -17,7 +17,7 @@ Como sensación global de comunidad, la percepción por parte de los participant
 
   * Se plantea la creación de un **equipo de betatesters** formado por personas con una participación activa y demostrable en la comunidad (en principio a través de los foros). Dichos betatesters recibirían incentivos en forma de regalos (camisetas, peluches, etc) por su labor. Parece que queda un poco en el aire cómo controlar que el testeo llevado a cabo por cada persona es real y no un engaño para llevarse regalos (parece que ya ha habido malas experiencias al respecto durante las votaciones de los fondos de pantalla para guadalinex).
   * Se plantea el **integrar la comunidad dentro del escritorio de Guadalinex** de alguna forma. Sería bueno que durante la primera instalación de una guadalinex el usuario viera que existe una comunidad por detrás con la cual puede contar. De manera práctica se dan varias ideas de cómo llevar esto a cabo:
-    - Crear un jabber oficial de Guadalinex y/o preconfigurar xchat con un canal oficial de Guadalinex. En relación a ésto se nombra el proyecto [[https://wiki.ubuntu.com/OneToOneLiveSupport | OneToOneLiveSupport]] de Ubuntu.
+    - Crear un jabber oficial de Guadalinex y/o preconfigurar xchat con un canal oficial de Guadalinex. En relación a ésto se nombra el proyecto [OneToOneLiveSupport](https://wiki.ubuntu.com/OneToOneLiveSupport) de Ubuntu.
     - Crear una aplicación de escritorio (GDesklet quizás) que podría ofrecer lo siguiente:
       - Facilidad en el registro de nuevo usuario en la web de guadalinex directamente a través del plugin
       - Mostrar mediante actualizaciones periódicas los últimos mensajes en los foros mediante un globo informativo.
