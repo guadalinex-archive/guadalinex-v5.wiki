@@ -2,7 +2,7 @@
 
 
 
-#### Índice de contenidos ====
+#### Índice de contenidos
   1. Visión General
     1. [[Introducción a la creación de distribuciones]]
       1. [[Análisis y Diseño]]
