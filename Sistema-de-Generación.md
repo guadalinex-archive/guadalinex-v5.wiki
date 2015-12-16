@@ -236,7 +236,7 @@ El Builder de generación de entregables se alimenta de un repositorio intermedi
 
 ###### Ficheros de configuración
 
-Testsys lo componen una serie de ficheros-librerías base y un archivo de configuración llamado guadalinex.py donde se definen la url de subversion, rutas de salida de los paquetes construidos, hora del __nightly-build__, etcétera. Véase [[Sistema-de-Generación#procedimiento3|Instalación de Testsys]].
+Testsys lo componen una serie de ficheros-librerías base y un archivo de configuración llamado guadalinex.py donde se definen la url de subversion, rutas de salida de los paquetes construidos, hora del __nightly-build__, etcétera. Véase [[Instalación de Testsys|Sistema-de-Generación#procedimiento]].
 
 ###Instalación
 
@@ -362,7 +362,7 @@ Adicionalmente, ciertas variables de identidad del proyecto como: Nombre del pro
 
 #### Arranque/Parada
 
-Tomando las rutas de instalación de Testsys que hemos seguido en la ([[guia de instalación|testsysSistema-de-Generación#procedimiento3]]) esta sería la secuencia de inicio:
+Tomando las rutas de instalación de Testsys que hemos seguido en la ([[guia de instalación|Sistema-de-Generación#procedimiento]]) esta sería la secuencia de inicio:
 
 ```bash
 user@host:$ cd /var/testsys/pkgbuilderbot; make start
