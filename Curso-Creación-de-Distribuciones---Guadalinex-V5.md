@@ -32,7 +32,7 @@
       1. [[Configuración de aplicaciones]]
   1. Sistema Live
     1. Initramfs: Donde todo empieza
-      1. [[Initramfs:¿Qué es?]]
+      1. [[¿Qué es?]]
       1. [[Estructura]]
       1. [[Archivos principales]]
     1. Squashfs y Unionfs: Más en menos
