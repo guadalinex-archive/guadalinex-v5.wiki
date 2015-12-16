@@ -47,7 +47,7 @@ Observa los procedimientos ya creados y usa la [[plantilla|ProcedimientosPlantil
 
 ##### ¿Cómo digo que estoy de acuerdo con un procedimiento?
 
-En cada procedimiento hay una tabla al final donde se pueden añadir comentarios. En la [[ProcedimientosPlantilla | plantilla]] hay un ejemplo claro.
+En cada procedimiento hay una tabla al final donde se pueden añadir comentarios. En la [[plantilla|ProcedimientosPlantilla]] hay un ejemplo claro.
 
 ##### ¿Qué estados puede tener un procedimiento?
 
