@@ -299,6 +299,7 @@ Personalizar gensys es tan sencillo como indicar el **codename** de la distribuc
 
 ##### Procedimiento
 
+
 ###### Instalación de buildbot
 
 Se ha podido contrastar el funcionamiento de testsys bajo las versiones 0.7.7 y 0.7.8 de Buildbot. No se garantiza el funcionamiento en versiones superiores o inferiores.
