@@ -29,7 +29,7 @@ Los componentes 'base' se tratan de servicios ampliamente usados en el mundo del
 
 Por otra parte, tanto testsys como los aplicativos para la generación de iso están basados en software de integración y generación ampliamente usados, a los que se les ha desarrollado una capa de abstracción para hacerlos más específicos.
 
-Comentaremos a continuación la arquitectura de cada uno de los componentes. Véase [[Instalación|sistema_de_generacion#instalacion]] para instrucciones de instalación y configuración de los componentes.
+Comentaremos a continuación la arquitectura de cada uno de los componentes. Véase [[Instalación|Sistema-de-Generación#instalacion]] para instrucciones de instalación y configuración de los componentes.
 
 
 
@@ -232,11 +232,11 @@ El metapkgBuilder ejecuta la siguiente sucesión de BuildSteps:
 
 Existe un Scheduler programado __ala nightly-build__ para la generación de los entregables (repositorio e iso). Este Scheduler puede también ser ejecutado bajo demanda desde la interfaz web.
 
-El Builder de generación de entregables se alimenta de un repositorio intermedio que se genera con el contenido de __/var/mirror/pkgs__ y el repositorio de la distrubución padre. (Véase [[Generación de entregables|sistema_de_generacion]] para más información).
+El Builder de generación de entregables se alimenta de un repositorio intermedio que se genera con el contenido de __/var/mirror/pkgs__ y el repositorio de la distrubución padre. (Véase [[Generación de entregables|Sistema-de-Generación]] para más información).
 
 ###### Ficheros de configuración
 
-Testsys lo componen una serie de ficheros-librerías base y un archivo de configuración llamado guadalinex.py donde se definen la url de subversion, rutas de salida de los paquetes construidos, hora del __nightly-build__, etcétera. Véase [[sistema_de_generacion#procedimiento3|Instalación de Testsys]].
+Testsys lo componen una serie de ficheros-librerías base y un archivo de configuración llamado guadalinex.py donde se definen la url de subversion, rutas de salida de los paquetes construidos, hora del __nightly-build__, etcétera. Véase [[Sistema-de-Generación#procedimiento3|Instalación de Testsys]].
 
 ###Instalación
 
@@ -315,7 +315,7 @@ user@host:/tmp$ cd buildbot-0.7.8
 user@host:/tmp$ python setup.py install
 ```
 
-A continuación elegimos un directorio donde albergar el maestros y los esclavos (véase [[sistema_de_generacion#testsys]] para conocer qué significa esto). Por ejemplo sobre el directorio __/var/testsys__/:
+A continuación elegimos un directorio donde albergar el maestros y los esclavos (véase [[Sistema-de-Generación#testsys]] para conocer qué significa esto). Por ejemplo sobre el directorio __/var/testsys__/:
 
   * Crear maestro:
 ```bash
@@ -362,7 +362,7 @@ Adicionalmente, ciertas variables de identidad del proyecto como: Nombre del pro
 
 #### Arranque/Parada
 
-Tomando las rutas de instalación de Testsys que hemos seguido en la ([[guia de instalación|testsyssistema_de_generacion#procedimiento3]]) esta sería la secuencia de inicio:
+Tomando las rutas de instalación de Testsys que hemos seguido en la ([[guia de instalación|testsysSistema-de-Generación#procedimiento3]]) esta sería la secuencia de inicio:
 
 ```bash
 user@host:$ cd /var/testsys/pkgbuilderbot; make start
@@ -393,7 +393,7 @@ Supone tres pasos:
   * Realizar un __commit__ correcto del primer tag (no necesario en metapaquetes)
 
 
-Como ya se comentó en el apartado [[control de versiones|sistema_de_generacion#control_de_versiones]], es necesario que cada paquete fuente esté alojado en un subdirectorio propio bajo un la rama de metapaquetes o paquetes según le corresponda. Si se trata de un paquete es necesario que el subdirectorio de éste contenga __trunk__/ y __tags__/, esto no es necesario para el metapaquete.
+Como ya se comentó en el apartado [[control de versiones|Sistema-de-Generación#control_de_versiones]], es necesario que cada paquete fuente esté alojado en un subdirectorio propio bajo un la rama de metapaquetes o paquetes según le corresponda. Si se trata de un paquete es necesario que el subdirectorio de éste contenga __trunk__/ y __tags__/, esto no es necesario para el metapaquete.
 
 Suponiendo que los nombres de las ramas sean __apps__/ para paquetes y __metapkgs__/ para metapaquetes así se hospedarían en subversion nuestros paquetes iniciales ejemplo_pkg1 y el metapaquete ejemplo_metapkg1:
 
@@ -427,7 +427,7 @@ metapkgs = [
 ]
 ```
 
-Reiniciamos buildbot (Véase [[Arranque/Parada|sistema_de_generacion#arranque_parada]]) y desde la interfaz web puede observarse las columnas respectivas a estos dos nuevos elementos.
+Reiniciamos buildbot (Véase [[Arranque/Parada|Sistema-de-Generación#arranque_parada]]) y desde la interfaz web puede observarse las columnas respectivas a estos dos nuevos elementos.
 
 Antes de realizar las primeras construcciones cabe asegurarse que las dependencias de construcción/compilación del paquete en cuestión están instaladas en la máquina que alberga al sistema de generación.
 
@@ -481,7 +481,7 @@ Este comportamiento será por igual para la ejecución de todo test unitario de 
 
 Existe una variable de configuración en el fichero guadalinex.py llamada __gensys_time__ donde definir, en formato HH:MM, la hora de lanzamiento del Builder gensys.
 
-Tras realizar estos cambios será necesario reiniciar Testsys, (véase [[Arranque/Parada|sistema_de_generacion#arranque_parada]]).
+Tras realizar estos cambios será necesario reiniciar Testsys, (véase [[Arranque/Parada|Sistema-de-Generación#arranque_parada]]).
 
 
 #### Deshabilitar interfaz web read-only
