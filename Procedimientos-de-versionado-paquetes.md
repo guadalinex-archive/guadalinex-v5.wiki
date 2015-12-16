@@ -1,6 +1,6 @@
-### Procedimiento de versionado de paquetes ======
+### Procedimiento de versionado de paquetes
 
-#### Descripción =====
+#### Descripción
 
 Este debe ser el modo en que se versionarán los paquetes de personalización con el sistema de generación y como se deberán crear los paquetes para que el sistema de generación funcione correctamente.
 
