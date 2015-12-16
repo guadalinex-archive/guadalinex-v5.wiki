@@ -41,7 +41,7 @@
       1. [[Squashfs + Unionfs]]
     1. [[¿Donde personalizar?]]
     1. Instalador Live
-      1. [[¿Qué es?| nstalador_que_es]]
+      1. [[¿Qué es?| instalador_que_es]]
       1. [[¿Cómo funciona?]]
       1. [[¿Cómo personalizarlo?]]
   1. [[Sistema de Generación]]
