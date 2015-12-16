@@ -232,7 +232,7 @@ El metapkgBuilder ejecuta la siguiente sucesión de BuildSteps:
 
 Existe un Scheduler programado __ala nightly-build__ para la generación de los entregables (repositorio e iso). Este Scheduler puede también ser ejecutado bajo demanda desde la interfaz web.
 
-El Builder de generación de entregables se alimenta de un repositorio intermedio que se genera con el contenido de __/var/mirror/pkgs__ y el repositorio de la distrubución padre. (Véase [[Generación de entregables|sistema_de_generacion#generacion_de_entregables]] para más información).
+El Builder de generación de entregables se alimenta de un repositorio intermedio que se genera con el contenido de __/var/mirror/pkgs__ y el repositorio de la distrubución padre. (Véase [[Generación de entregables|sistema_de_generacion]] para más información).
 
 ###### Ficheros de configuración
 
