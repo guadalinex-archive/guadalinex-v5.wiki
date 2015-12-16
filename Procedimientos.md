@@ -43,7 +43,7 @@ A continuación se resume el workflow de procedimientos:
 ####  FAQ
 ##### ¿Cómo proponer un nuevo procedimiento?
 
-Observa los procedimientos ya creados y usa la [[ProcedimientosPlantilla | plantilla]] para proponer un nuevo procedimiento.
+Observa los procedimientos ya creados y usa la [[plantilla|ProcedimientosPlantilla]] para proponer un nuevo procedimiento.
 
 ##### ¿Cómo digo que estoy de acuerdo con un procedimiento?
 
