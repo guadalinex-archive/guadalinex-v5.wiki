@@ -1,5 +1,5 @@
 ###  ¿Cómo funciona? 
-- A continuación podemos ver capturas de imágenes del instalador en acción.
+ A continuación podemos ver capturas de imágenes del instalador en acción.
 
   * Aterrizamos en la pantalla inicial del instalador. En la pantalla inicial, se nos informará sobre el sistema operativo y sus aplicativos que estamos a punto de instalar. Cuando pulsemos siguiente, se iniciara la instalación de Guadalinex. 
 {{ curso-distribuciones:03_instalador_live_01.png?500x429 |Pantalla inicial del instalador}}
