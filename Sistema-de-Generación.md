@@ -78,7 +78,7 @@ En ejemplo de organización podría ser:
 
 **Notas:** En este ejemplo 
   * Hemos reservado los siguientes nombres: apps, metapkgs, trunk, tags (a posterior deberemos indicar estos nombres al sistema de integración testsys).
-  * Cualquier otra rama será ignorada, como es el caso de //doc///
+  * Cualquier otra rama será ignorada, como es el caso de __doc__/
 
 
 
@@ -164,19 +164,19 @@ Testsys se construyó como una capa de abstracción/especialización de Buildbot
 
 ##### Buildbot
 
-Buildbot consta de dos tipos de entidades: un único //buildmaster// y uno o más //buildslaves// conectados en topología estrella. El //buildmaster// toma las decisiones de qué, cómo y cuándo construir. Éste envía comandos para ser ejecutados por los esclavos, los cuales simplemente llevan a cabo la ejecución y devuelven el resultado. Es función del master gestionar toda la lógica.
+Buildbot consta de dos tipos de entidades: un único __buildmaster__ y uno o más __buildslaves__ conectados en topología estrella. El __buildmaster__ toma las decisiones de qué, cómo y cuándo construir. Éste envía comandos para ser ejecutados por los esclavos, los cuales simplemente llevan a cabo la ejecución y devuelven el resultado. Es función del master gestionar toda la lógica.
 
-El //buildmaster// es, generalmente, alimentado por los cambios producidos en un sistema de control de versiones, y en base a estos se toman las decisiones de descarga/compilación/testeo produciendose diversos mensajes de estado durante el proceso.
+El __buildmaster__ es, generalmente, alimentado por los cambios producidos en un sistema de control de versiones, y en base a estos se toman las decisiones de descarga/compilación/testeo produciendose diversos mensajes de estado durante el proceso.
 
 {{curso-distribuciones:02_testsys_01.png|}}
 
 El master es configurado y mantenido por el administrador, quien es, generalmente, miembro de equipo de desarrollo del proyecto y es encargado de definir su comporamiento. Los esclavos pueden considerarse como 'tontos' (simplemente llevar a cabo operaciones enviadas por el master) y no necesitan mantenimiento ni responsable.
 
-Los //buildslaves// pueden residir en la misma máquina que el //buildmaster// o en diferentes máquinas de diferentes arquitecturas inclusive, de tal forma que se podría ordenar una compilación en varias arquitecturas de un mismo software fácilmente. La comunicación //buildmaster// <-> //buildslave// se realiza por sockets TCP y pueden vivir tras un firewall o NAT ya que son los esclavos los encargados de conectarse al maestro y no al revés.
+Los __buildslaves__ pueden residir en la misma máquina que el __buildmaster__ o en diferentes máquinas de diferentes arquitecturas inclusive, de tal forma que se podría ordenar una compilación en varias arquitecturas de un mismo software fácilmente. La comunicación __buildmaster__ <-> __buildslave__ se realiza por sockets TCP y pueden vivir tras un firewall o NAT ya que son los esclavos los encargados de conectarse al maestro y no al revés.
 
 {{curso-distribuciones:02_testsys_02.png|}}
 
-El //buildmaster// consiste de diversos componentes:
+El __buildmaster__ consiste de diversos componentes:
 
   * ChangeSource: Encargado de escuchar/recibir el log cambios producido en el sistema de control de versiones (vcs)
   * Scheduler: Colectan los cambios del vcs, los gestiona y empaqueta en Builders para su construcción en los esclavos
@@ -185,12 +185,12 @@ El //buildmaster// consiste de diversos componentes:
 
 {{curso-distribuciones:02_testsys_03.png|}}
 
-Bajo este esquema puede ahora comprenderse cómo //buildmaster// ordena a los //buildslaves//: Les envía lo que hay que hacer organizado en Builders.
+Bajo este esquema puede ahora comprenderse cómo __buildmaster__ ordena a los __buildslaves__: Les envía lo que hay que hacer organizado en Builders.
 Este es un ejemplo de la interfaz de Buildbot:
 
 {{curso-distribuciones:02_testsys_04.png|}}
 
-Cada columna representa las sucesivas ejecuciones a lo largo del tiempo de cada Builder. Cada sección de un Build (ejecución de un Builder) representa un Buildstep. Si se hace click en el título de la columna aparece una ventana de información acerca de en qué //buildslave// se está ejecutando ese builder y qué evento en el vcs disparó la ejecución de éste.
+Cada columna representa las sucesivas ejecuciones a lo largo del tiempo de cada Builder. Cada sección de un Build (ejecución de un Builder) representa un Buildstep. Si se hace click en el título de la columna aparece una ventana de información acerca de en qué __buildslave__ se está ejecutando ese builder y qué evento en el vcs disparó la ejecución de éste.
 
 ##### Buildbot orientado a distros: Testsys
 
@@ -205,7 +205,7 @@ Conceptualmente el esquema de arquitectura de Testsys es el siguiente:
 
 {{curso-distribuciones:02_testsys_05.png|}}
 
-Contamos con un //buildmaster// llamado gv5master y dos //buildslaves// llamados PkgBuilderBot (construcción de paquetes) y GensysBot (generación de entregables). Formalmente se auto-genera un Builder para cada paquete/metapaquete fuente a procesar. Los Builder del tipo paquete ejecutan una serie de pasos (BuildSteps) y los metapkgs otros.
+Contamos con un __buildmaster__ llamado gv5master y dos __buildslaves__ llamados PkgBuilderBot (construcción de paquetes) y GensysBot (generación de entregables). Formalmente se auto-genera un Builder para cada paquete/metapaquete fuente a procesar. Los Builder del tipo paquete ejecutan una serie de pasos (BuildSteps) y los metapkgs otros.
 
 ###### Construcción de paquetes
 
@@ -214,15 +214,15 @@ El maestro gestiona toda la lógica de detección de eventos en svn, distingue s
 El appBuilder lo forman un grupo de BuildSteps ordenados para: 
   * Realizar un checkout del svn
   * Construir el paquete con la herramienta debuild
-  * Observar los //warning// y //errors// anunciados por Lintian.
+  * Observar los __warning__ y __errors__ anunciados por Lintian.
   * Ejecutar los tests unitarios del paquete (si hubieran)
-  * Subir los ficheros resultantes a ///var/mirror/pkgs//
+  * Subir los ficheros resultantes a __/var/mirror/pkgs__
 
 El metapkgBuilder ejecuta la siguiente sucesión de BuildSteps:
   * Realizar checkout del svn
   * Construir el paquete con la herramienta GCS
   * Ejecutar los tests unitarios del paquete (si hubieran)
-  * Subir los ficheros resultantes a ///var/mirror/pkgs//
+  * Subir los ficheros resultantes a __/var/mirror/pkgs__
 
 **Nota**: Mediante configuración se puede forzar a Testsys para que declare todo el Build como nulo si se producen errores en Lintian o cualquiera de los test unitarios.
 
@@ -230,13 +230,13 @@ El metapkgBuilder ejecuta la siguiente sucesión de BuildSteps:
 
 ###### Generación de los entregables
 
-Existe un Scheduler programado //ala nightly-build// para la generación de los entregables (repositorio e iso). Este Scheduler puede también ser ejecutado bajo demanda desde la interfaz web.
+Existe un Scheduler programado __ala nightly-build__ para la generación de los entregables (repositorio e iso). Este Scheduler puede también ser ejecutado bajo demanda desde la interfaz web.
 
-El Builder de generación de entregables se alimenta de un repositorio intermedio que se genera con el contenido de ///var/mirror/pkgs// y el repositorio de la distrubución padre. (Véase [[Generación de entregables|sistema_de_generacion#generacion_de_entregables]] para más información).
+El Builder de generación de entregables se alimenta de un repositorio intermedio que se genera con el contenido de __/var/mirror/pkgs__ y el repositorio de la distrubución padre. (Véase [[Generación de entregables|sistema_de_generacion#generacion_de_entregables]] para más información).
 
 ###### Ficheros de configuración
 
-Testsys lo componen una serie de ficheros-librerías base y un archivo de configuración llamado guadalinex.py donde se definen la url de subversion, rutas de salida de los paquetes construidos, hora del //nightly-build//, etcétera. Véase [[sistema_de_generacion#procedimiento3|Instalación de Testsys]].
+Testsys lo componen una serie de ficheros-librerías base y un archivo de configuración llamado guadalinex.py donde se definen la url de subversion, rutas de salida de los paquetes construidos, hora del __nightly-build__, etcétera. Véase [[sistema_de_generacion#procedimiento3|Instalación de Testsys]].
 
 ###Instalación
 
@@ -305,9 +305,9 @@ instalacion
 
 Se ha podido contrastar el funcionamiento de testsys bajo las versiones 0.7.7 y 0.7.8 de Buildbot. No se garantiza el funcionamiento en versiones superiores o inferiores.
 
-A día de hoy Buildbot se encuentra disponible el los repositorios tanto de Debian como Ubuntu, no obstante, para las versiones soportadas, el //tar.gz// puede ser descargado desde la [[web oficial|http://buildbot.net]].
+A día de hoy Buildbot se encuentra disponible el los repositorios tanto de Debian como Ubuntu, no obstante, para las versiones soportadas, el __tar.gz__ puede ser descargado desde la [[web oficial|http://buildbot.net]].
 
-Una vez descargado el proceso de instalación es sencillo, dado que se trata de un paquete python //standard-build//:
+Una vez descargado el proceso de instalación es sencillo, dado que se trata de un paquete python __standard-build__:
 
 ```bash
 user@host:/tmp$ tar zxf buildbot-0.7.8.tar.gz 
@@ -315,7 +315,7 @@ user@host:/tmp$ cd buildbot-0.7.8
 user@host:/tmp$ python setup.py install
 ```
 
-A continuación elegimos un directorio donde albergar el maestros y los esclavos (véase [[sistema_de_generacion#testsys]] para conocer qué significa esto). Por ejemplo sobre el directorio ///var/testsys///:
+A continuación elegimos un directorio donde albergar el maestros y los esclavos (véase [[sistema_de_generacion#testsys]] para conocer qué significa esto). Por ejemplo sobre el directorio __/var/testsys__/:
 
   * Crear maestro:
 ```bash
@@ -334,7 +334,7 @@ user@host:/tmp$ cp /var/testsys/gensysbot/Makefile.sample /var/testsys/gensysbot
 
 ###### Instalación Testsys
 
-En el momento en el que esta guía fue redactada, Testsys se trata simplemente de un conjunto de ficheros que reescriben ciertas funcionalidades de Buildbot, aportan nuevas //features// y un fichero de configuración. Por tanto, la instalación es tan sencilla como copiar dichos ficheros directamente sobre la raíz del maestro buildbot. 
+En el momento en el que esta guía fue redactada, Testsys se trata simplemente de un conjunto de ficheros que reescriben ciertas funcionalidades de Buildbot, aportan nuevas __features__ y un fichero de configuración. Por tanto, la instalación es tan sencilla como copiar dichos ficheros directamente sobre la raíz del maestro buildbot. 
 Actualmente el código de Testsys reside en la [[forja de Guadalinex v5|http://forja.guadalinex.org/guadalinexv5/testsys/]].
 
 Tomando las rutas de instalación del maestro buildbot del ejemplo anterior, puede procederse a la instalación tal que así:
@@ -349,14 +349,14 @@ user@host:/var/testsys/gv5master$ svn export --force http://forja.guadalinex.org
 El fichero guadalinex.py contiene las variables de configuración necesarias para personalizar el sistema de generación:
 Cada variable del fichero está ampliamente documentada. Destacamos:
 
-  * //apps//: Diccionario python con el listado de ramas de subversion a procesar para llevar a cabo la construcción del paquete fuente que alberga
-  * //metapkgs//: Similar a //apps// pero para los metapaquetes construidos con gcs
-  * //svn//: URL del repositorio subversion
-  * //gensys_time//: Hora a la que comenzar el //nightly-build// de la iso de nuestra distribución
-  * //upload_dir//: Directorio de salida de los paquetes fuente y binario resultante de la construcción de éstos.
-  * //raw_image//: Directorio de salida de la iso
+  * __apps__: Diccionario python con el listado de ramas de subversion a procesar para llevar a cabo la construcción del paquete fuente que alberga
+  * __metapkgs__: Similar a __apps__ pero para los metapaquetes construidos con gcs
+  * __svn__: URL del repositorio subversion
+  * __gensys_time__: Hora a la que comenzar el __nightly-build__ de la iso de nuestra distribución
+  * __upload_dir__: Directorio de salida de los paquetes fuente y binario resultante de la construcción de éstos.
+  * __raw_image__: Directorio de salida de la iso
 
-Adicionalmente, ciertas variables de identidad del proyecto como: Nombre del proyecto, URL oficial del proyecto o URL/Puerto de la interfaz web a Testsys pueden ser configuradas en el fichero master.cfg dentro de la sección //PROJECT IDENTITY//.
+Adicionalmente, ciertas variables de identidad del proyecto como: Nombre del proyecto, URL oficial del proyecto o URL/Puerto de la interfaz web a Testsys pueden ser configuradas en el fichero master.cfg dentro de la sección __PROJECT IDENTITY__.
 
 ###Guía de uso
 
@@ -390,12 +390,12 @@ Supone tres pasos:
   * Generar los directorios necesarios en subversion
   * Instalar las dependencias de construcción del paquete/metapaquete, en la máquina del sistema de generación.
   * Incluir paquete en Testsys
-  * Realizar un //commit// correcto del primer tag (no necesario en metapaquetes)
+  * Realizar un __commit__ correcto del primer tag (no necesario en metapaquetes)
 
 
-Como ya se comentó en el apartado [[control de versiones|sistema_de_generacion#control_de_versiones]], es necesario que cada paquete fuente esté alojado en un subdirectorio propio bajo un la rama de metapaquetes o paquetes según le corresponda. Si se trata de un paquete es necesario que el subdirectorio de éste contenga //trunk/// y //tags///, esto no es necesario para el metapaquete.
+Como ya se comentó en el apartado [[control de versiones|sistema_de_generacion#control_de_versiones]], es necesario que cada paquete fuente esté alojado en un subdirectorio propio bajo un la rama de metapaquetes o paquetes según le corresponda. Si se trata de un paquete es necesario que el subdirectorio de éste contenga __trunk__/ y __tags__/, esto no es necesario para el metapaquete.
 
-Suponiendo que los nombres de las ramas sean //apps/// para paquetes y //metapkgs/// para metapaquetes así se hospedarían en subversion nuestros paquetes iniciales ejemplo_pkg1 y el metapaquete ejemplo_metapkg1:
+Suponiendo que los nombres de las ramas sean __apps__/ para paquetes y __metapkgs__/ para metapaquetes así se hospedarían en subversion nuestros paquetes iniciales ejemplo_pkg1 y el metapaquete ejemplo_metapkg1:
 
 ```bash
 /
@@ -409,7 +409,7 @@ Suponiendo que los nombres de las ramas sean //apps/// para paquetes y //metapkg
         `-- codigo
 ```
 
-A continuación se editaría el fichero //guadalinex.py// y ajustarían las variables //apps// y //metapkgs//:
+A continuación se editaría el fichero __guadalinex.py__ y ajustarían las variables __apps__ y __metapkgs__:
 
 ```python
 # Lista de nombre de las apps. El nombre debe coincidir con la rama de 
@@ -431,7 +431,7 @@ Reiniciamos buildbot (Véase [[Arranque/Parada|sistema_de_generacion#arranque_pa
 
 Antes de realizar las primeras construcciones cabe asegurarse que las dependencias de construcción/compilación del paquete en cuestión están instaladas en la máquina que alberga al sistema de generación.
 
-A partir de aquí, todo cambio producido en ejemplo_metapkg1 (vía subversion) disparará la construcción de éste y por cada nuevo tag de ejemplo_pkg1 que se lleve a //commit// disparará su construcción.
+A partir de aquí, todo cambio producido en ejemplo_metapkg1 (vía subversion) disparará la construcción de éste y por cada nuevo tag de ejemplo_pkg1 que se lleve a __commit__ disparará su construcción.
 
 #### Construir bajo demanda
 
@@ -455,12 +455,12 @@ En el campo "Branch to build" (rama a construir), en el caso de los paquetes bas
 
 Pueden incluirse test unitarios directamente en un paquete fuente que cumpla lo siguiente:
 
-  * Debe existir un ejecutable llamado //unittests// que dispara la ejecución de los tests unitarios.
+  * Debe existir un ejecutable llamado __unittests__ que dispara la ejecución de los tests unitarios.
   * Dicho ejecutable debe devolver !=0 en caso de error.
 
 El programador puede sentirse libre de utilizar la tecnología que desee para la implementación de los test unitarios siempre y cuando respete esos principios.
 
-El comportamiento de Testsys por defecto ante un error en la ejecución de los test unitarios de un paquete es cancelar el Build. Esto puede ser modificado a través de la variable de configuración //halt_on_unittest_error// del archivo de configuración guadalinex.py
+El comportamiento de Testsys por defecto ante un error en la ejecución de los test unitarios de un paquete es cancelar el Build. Esto puede ser modificado a través de la variable de configuración __halt_on_unittest_error__ del archivo de configuración guadalinex.py
 
 Si se desea modificar el nombre del ejecutable que dispara la ejecución de los test unitarios puede sustituirse, en el fichero master.cgf, la siguiente línea:
 
@@ -479,14 +479,14 @@ Este comportamiento será por igual para la ejecución de todo test unitario de 
 
 #### Cambiar la hora de generación de la iso
 
-Existe una variable de configuración en el fichero guadalinex.py llamada //gensys_time// donde definir, en formato HH:MM, la hora de lanzamiento del Builder gensys.
+Existe una variable de configuración en el fichero guadalinex.py llamada __gensys_time__ donde definir, en formato HH:MM, la hora de lanzamiento del Builder gensys.
 
 Tras realizar estos cambios será necesario reiniciar Testsys, (véase [[Arranque/Parada|sistema_de_generacion#arranque_parada]]).
 
 
 #### Deshabilitar interfaz web read-only
 
-La interfaz web por defecto de Testsys es operable por cualquier persona sin requerir autorización. Pueden existir casos en los que desee contar con una vista //read-only// de Testsys, por ejemplo para hacer público el estado del desarrollo de la distribución.
+La interfaz web por defecto de Testsys es operable por cualquier persona sin requerir autorización. Pueden existir casos en los que desee contar con una vista __read-only__ de Testsys, por ejemplo para hacer público el estado del desarrollo de la distribución.
 
 Dicha interfaz está habilitada por defecto a través del puerto 8011. Si se desea inhabilitar debe comentarse la siguiente línea del fichero master.cfg
 
