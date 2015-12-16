@@ -1,5 +1,5 @@
 ### Estructura
-Para Guadalinex v5 se creó un sistema live basado en el “initramfs” de Ubuntu y su estructura ([[Figura 1|estructura]]), que añadía un tipo de arranque (LIVE) a los ya soportados por este sistema (LOCAL: para arrancar desde discos conectados localmente como discos duros IDE, SCSI, SATA, usb, firewire, etc; y NFS: para arrancar sistemas remotos vía LTSP).
+Para Guadalinex v5 se creó un sistema live basado en el “initramfs” de Ubuntu y su estructura ([[Figura 1|estructura#]]), que añadía un tipo de arranque (LIVE) a los ya soportados por este sistema (LOCAL: para arrancar desde discos conectados localmente como discos duros IDE, SCSI, SATA, usb, firewire, etc; y NFS: para arrancar sistemas remotos vía LTSP).
 
 #### Figura 1 
 ```
