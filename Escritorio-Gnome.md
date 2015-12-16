@@ -7,7 +7,7 @@ Para profundizar más en este tema recomendamos mirar la documentación oficial 
 
 Veamos cómo personalizar las partes más relevantes. 
 
-  * [[Selector de sesión GDM]] 
+  * [[Selector de sesión GDM|Selector-de-sesión-(GDM)]] 
   * [[Fondo de Escritorio]] 
   * [[Imagen de 'Splash' del inicio de sesión]]
   * [[Menús]]
