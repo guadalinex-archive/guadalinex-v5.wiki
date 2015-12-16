@@ -13,9 +13,9 @@
       1. [[Descripción funcional de GCS]]
   1. Aspectos modificables de la distribución
     1. [[Nombre de la distribución]]
-      1. [[/etc/motd]]
-      1. [[/etc/issue]]
-      1. [[/etc/lsb-release]]
+      1. [[/etc/motd|etc-motd]]
+      1. [[/etc/issue|etc-issue]]
+      1. [[/etc/lsb-release|etc-lsb-release]]
     1. [[Imagen]]
       1. [[Isolinux y gfxboot]]
       1. [[Usplash]]
