@@ -4,7 +4,7 @@ Este evento está basado en las jornadas de trabajo de Ubuntu, los UDS (Ubuntu D
 
 Con la misma intención estamos preparando la segunda edición de este Encuentro de Colaboradores de Guadalinex. El evento se compone de un conjunto de sesiones de trabajo donde debatir e intercambiar ideas, comentarios y sugerencias para concretar la definición y especificaciones de la que será la próxima versión de Guadalinex.
 
-{{ecg07.jpg?750 |Encuentro 2007 }}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/ecg07.jpg" width="750 " alt="Encuentro 2007" title="Encuentro 2007" />
 
 Aunque están abiertas al público, estas sesiones de trabajo son guiadas y orientadas al desarrollador, de manera que los participantes deberían estar preparados para discutir cuestiones técnicas.
 

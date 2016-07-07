@@ -8,7 +8,7 @@ Importante, para que esto tenga sentido, los procedimientos que estén "Aceptado
 
 A continuación se resume el workflow de procedimientos:
 
-{{workflow-procedimientos.png|}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/workflow-procedimientos.png" />
 
 ####  Aceptados
 

@@ -6,7 +6,7 @@ Y si decimos que es un sistema mínimo que se monta en la memoria, antes de mont
 
 Pues bien, para aclararnos un poco, lo mejor es empezar por el principio: ¿Cómo arranca un sistema operativo y en concreto GNU/Linux?
 
-{{ curso-distribuciones:03_sistema_live_01.png |Figura 1: Arranque de un SO cualquiera y el de GNU/Linux }}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/curso-distribuciones/03_sistema_live_01.png" alt="Figura 1: Arranque de un SO cualquiera y el de GNU/Linux" title="Figura 1: Arranque de un SO cualquiera y el de GNU/Linux" />
 
 Según vemos en la Figura 1, una vez es cargado el kernel en memoria, junto con él se carga (si existe) el "initramfs", se lanza la ejecución del kernel y éste busca dónde debe arrancar la distribución. Si se carga un "initramfs", éste le servirá de sistema temporal desde el que detectar el disco donde está la distro y hacer más comprobaciones.
 
@@ -15,7 +15,7 @@ El "initramfs" es, en conclusión, un conjunto mínimo de directorios y archivos
 En realidad es un pequeño sistema live que sirve al kernel para poder ser más flexible
 y soportar más hardware. También para lanzar programas tipo "usplash", para tener arranques gráficos sin tener que parchear el kernel.
 
-{{ curso-distribuciones:03_sistema_live_02.png |Figura 2: De la BIOS al init }}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/curso-distribuciones/03_sistema_live_02.png" alt="Figura 2: De la BIOS al init" title="Figura 2: De la BIOS al init" />
 
 Una vez se localiza el sistema (instalado o live), se monta y se arranca su programa principal, es decir, el "init". El encargado de arrancar los sistemas GNU/Linux actuales.
 

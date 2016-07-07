@@ -109,19 +109,19 @@ Ambas imágenes tienen características similares, pero distinto formato. Lo ide
 
 Los pasos a llevar a cabo para obtener la imagen son los siguientes:
   * Crear una imagen en el Gimp (se puede hacer en otros, pero nos será más fácil con éste) de tamaño 640 x 480.
-{{ curso-distribuciones:02_creando_imagen_arranque_01.png?500x400 |Creando la nueva imagen}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/curso-distribuciones/02_creando_imagen_arranque_01.png" height="400 " width="500" alt="Creando la nueva imagen" title="Creando la nueva imagen" />
   * Editar la imagen
 {{ curso-distribuciones:02_creando_imagen_arranque_02.png?500x400 |Copiando logotipo en la imagen recién creada desde otro archivo. (Esto es un ejemplo)
 }}
-{{ curso-distribuciones:02_creando_imagen_arranque_03.png?500x400 |}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/curso-distribuciones/02_creando_imagen_arranque_03.png" height="400 " width="500" />
   * Aplanar la imagen
-{{ curso-distribuciones:02_creando_imagen_arranque_04.png?500x400 |}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/curso-distribuciones/02_creando_imagen_arranque_04.png" height="400 " width="500" />
   * Convertir a modo indexado con 14 colores. Dejaremos 2 para el texto y el isolinux. Así evitaremos sorpresas.
-{{ curso-distribuciones:02_creando_imagen_arranque_05.png?500x400 |}}
-{{ curso-distribuciones:02_creando_imagen_arranque_06.png?500x400 |}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/curso-distribuciones/02_creando_imagen_arranque_05.png" height="400 " width="500" />
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/curso-distribuciones/02_creando_imagen_arranque_06.png" height="400 " width="500" />
   * Guardar como archivo PPM en el caso de la imagen del Isolinux y PCX en el caso del Gfxboot. **Atención**: Para el Gfxboot ya habríamos acabado, los siguientes pasos son sólo para la imagen del Isolinux.
-{{ curso-distribuciones:02_creando_imagen_arranque_07.png?500x400 |}}
-{{ curso-distribuciones:02_creando_imagen_arranque_08.png?500x400 |}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/curso-distribuciones/02_creando_imagen_arranque_07.png" height="400 " width="500" />
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/curso-distribuciones/02_creando_imagen_arranque_08.png" height="400 " width="500" />
   * Convertir en formato .rle. Con el programa ppmtolss16, contenido en el paquete syslinux, pasaremos nuestro archivo de un formato a otro: 
 
     $ ppmtolss16 '#d0d0d0=7' < splash.ppm > splash.rle

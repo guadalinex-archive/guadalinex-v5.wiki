@@ -11,7 +11,7 @@ De ahí la importancia de guardar configuraciones, grupos de aplicaciones a inst
 
 Una vez tengamos el repositorio creado y listo, sólo nos quedará generar los CDs para facilitar la distribución de nuestro sistema operativo.
 
-{{ curso-distribuciones:01_personalizacion_distribucion_01.png?500x260 |Figura 3: Crear un repositorio desde donde instalar o generar los CDs distribuibles}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/curso-distribuciones/01_personalizacion_distribucion_01.png" height="260 " width="500" alt="Figura 3: Crear un repositorio desde donde instalar o generar los CDs distribuibles" title="Figura 3: Crear un repositorio desde donde instalar o generar los CDs distribuibles" />
 
 Por ejemplo, en Guadalinex v3 se contemplaron 2 posibles sistemas de distribución: un instalador no-live, basado en paquetes y un CD live, con su propio instalador. Cada uno convenientemente adaptado a nuestra imagen corporativa (“Artwork”). En la versión actual de Guadalinex, la v5, no se mantienen estos dos sistemas de distribución, ya que cambia la organización y jerarquía de los paquetes de configuración, como se verá más adelante.
 

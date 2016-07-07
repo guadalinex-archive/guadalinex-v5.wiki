@@ -9,7 +9,7 @@ Como hemos visto a lo largo de esta guía, el proceso de construcción de una di
   * Un generador de isos: que toma el repositorio para construir los medios entregables
   * Un sistema de integración continua: capaz de detectar eventos en subversion e iniciar la construcción del paquete
 
-{{curso-distribuciones:04_vistazo_general_01.png?604x329|}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/curso-distribuciones/04_vistazo_general_01.png" height="329" width="604" />
 
 Gracias a este sistema, el desarrollador solo debe preocuparse de organizar los cambios en la distribución, mediante paquetes, y observar cómo se integran estos cambios en el sistema. El sistema de generación velará por:
 
@@ -168,13 +168,13 @@ Buildbot consta de dos tipos de entidades: un único __buildmaster__ y uno o má
 
 El __buildmaster__ es, generalmente, alimentado por los cambios producidos en un sistema de control de versiones, y en base a estos se toman las decisiones de descarga/compilación/testeo produciendose diversos mensajes de estado durante el proceso.
 
-{{curso-distribuciones:02_testsys_01.png|}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/curso-distribuciones/02_testsys_01.png" />
 
 El master es configurado y mantenido por el administrador, quien es, generalmente, miembro de equipo de desarrollo del proyecto y es encargado de definir su comporamiento. Los esclavos pueden considerarse como 'tontos' (simplemente llevar a cabo operaciones enviadas por el master) y no necesitan mantenimiento ni responsable.
 
 Los __buildslaves__ pueden residir en la misma máquina que el __buildmaster__ o en diferentes máquinas de diferentes arquitecturas inclusive, de tal forma que se podría ordenar una compilación en varias arquitecturas de un mismo software fácilmente. La comunicación __buildmaster__ <-> __buildslave__ se realiza por sockets TCP y pueden vivir tras un firewall o NAT ya que son los esclavos los encargados de conectarse al maestro y no al revés.
 
-{{curso-distribuciones:02_testsys_02.png|}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/curso-distribuciones/02_testsys_02.png" />
 
 El __buildmaster__ consiste de diversos componentes:
 
@@ -183,12 +183,12 @@ El __buildmaster__ consiste de diversos componentes:
   * Builder: Un builder conoce la secuencia de pasos a llevar a cabo con el código, por ejemplo, obtener desde vcs, compilar, testear y subir el ejecutable por FTP a un directorio.
   * BuildStep: Cada uno de los pasos de un Builder.
 
-{{curso-distribuciones:02_testsys_03.png|}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/curso-distribuciones/02_testsys_03.png" />
 
 Bajo este esquema puede ahora comprenderse cómo __buildmaster__ ordena a los __buildslaves__: Les envía lo que hay que hacer organizado en Builders.
 Este es un ejemplo de la interfaz de Buildbot:
 
-{{curso-distribuciones:02_testsys_04.png|}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/curso-distribuciones/02_testsys_04.png" />
 
 Cada columna representa las sucesivas ejecuciones a lo largo del tiempo de cada Builder. Cada sección de un Build (ejecución de un Builder) representa un Buildstep. Si se hace click en el título de la columna aparece una ventana de información acerca de en qué __buildslave__ se está ejecutando ese builder y qué evento en el vcs disparó la ejecución de éste.
 
@@ -203,7 +203,7 @@ Existen diversas dificultades para el uso de Buildbot en nuestro sistema de gene
 
 Conceptualmente el esquema de arquitectura de Testsys es el siguiente:
 
-{{curso-distribuciones:02_testsys_05.png|}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/curso-distribuciones/02_testsys_05.png" />
 
 Contamos con un __buildmaster__ llamado gv5master y dos __buildslaves__ llamados PkgBuilderBot (construcción de paquetes) y GensysBot (generación de entregables). Formalmente se auto-genera un Builder para cada paquete/metapaquete fuente a procesar. Los Builder del tipo paquete ejecutan una serie de pasos (BuildSteps) y los metapkgs otros.
 
@@ -226,7 +226,7 @@ El metapkgBuilder ejecuta la siguiente sucesión de BuildSteps:
 
 **Nota**: Mediante configuración se puede forzar a Testsys para que declare todo el Build como nulo si se producen errores en Lintian o cualquiera de los test unitarios.
 
-{{curso-distribuciones:02_testsys_06.png|}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/curso-distribuciones/02_testsys_06.png" />
 
 ###### Generación de los entregables
 

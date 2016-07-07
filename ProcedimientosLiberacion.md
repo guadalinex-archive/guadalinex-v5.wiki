@@ -11,7 +11,7 @@ Esta propuesta pretende dar forma a un procedimiento que regule el conjunto de c
 
 La propuesta actual establece el siguiente esquema de trabajo para cada versión entregable.
 
-{{procedimiento_liberacion.png| Procedimiento de liberación}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/procedimiento_liberacion.png" alt="Procedimiento de liberación" title="Procedimiento de liberación" />
 
 El punto de partida para cada nueva versión serán un conjunto inicial de características o requisitos, con las que deberá contar antes de ser liberada. 
 

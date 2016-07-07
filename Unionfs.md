@@ -6,7 +6,7 @@ Si un sistema de ficheros estándar (ext3, xfs, vfat, ntfs, etc) interpreta y tr
 Pero el contenido de este último directorio resultante es la diferencia entre los directorios que se está interpretando. 
 
 Para verlo más claro, tenemos el siguiente gráfico:
-{{ curso-distribuciones:03_unionfs_01.png?350x213 |Abstracción del funcionamiento del Unionfs y su vista resultante para el usuario y las aplicaciones}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/curso-distribuciones/03_unionfs_01.png" height="213 " width="350" alt="Abstracción del funcionamiento del Unionfs y su vista resultante para el usuario y las aplicaciones" title="Abstracción del funcionamiento del Unionfs y su vista resultante para el usuario y las aplicaciones" />
 
 
 

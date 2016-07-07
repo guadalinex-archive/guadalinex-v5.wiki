@@ -18,7 +18,7 @@ Los paquetes y metapaquetes más relevantes son los siguientes:
   * guadalinex-desktop: Es tal vez el metapaquete más importante, y tiene dependencias a los paquetes que formarán parte del escritorio de Guadalinex.
   * guadalinex-artwork: En este paquete, se ha recogido la mayor parte del artwork específico de Guadalinex: fondos, tema de GDM, fuentes, iconos, etc
 
-{{ curso-distribuciones:01_estructura_metapaquetes_01.png?650x260 |Jerarquía de paquetes y metapaquetes de Guadalinex v4}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/curso-distribuciones/01_estructura_metapaquetes_01.png" height="260 " width="650" alt="Jerarquía de paquetes y metapaquetes de Guadalinex v4" title="Jerarquía de paquetes y metapaquetes de Guadalinex v4" />
 
 Aparte de los metapaquetes, que se encargan de instalar, a su vez, determinados paquetes y aplicaciones, existen los correspondientes metapaquetes de configuración (como “guadalinex-desktop-conf”).
 Éstos se encargan de llevar a cabo la configuración específica de las aplicaciones que instala el correspondiente metapaquete. 

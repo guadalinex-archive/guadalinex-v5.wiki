@@ -3,7 +3,7 @@
 
 Como podemos observar, todo el diseño parte de nuestro grupo de usuarios, de lo que necesitan y de lo que conocen. 
 
-{{ curso-distribuciones:01_analisis_diseno_01.png?500x260 |Figura 1: Diseño orientado al usuario}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/curso-distribuciones/01_analisis_diseno_01.png" height="260 " width="500" alt="Figura 1: Diseño orientado al usuario" title="Figura 1: Diseño orientado al usuario" />
 
 Éstos son conceptos muy básicos, pero importantes. Nuestra distro no cumplirá su función si no le permite hacer al usuario lo que necesita hacer. Ni tampoco si el nivel de conocimientos o experiencia requeridos es muy superior o inferior al de estos usuarios. 
 

@@ -4,45 +4,45 @@
 
 #### Escritorio
 
-{{escritorio_gv5_a.jpg?200|}}
-{{escritorio_gv5_b.jpg?200|}}
-{{0326-escritorio.jpg?200|}}
-{{0328-escritorio.jpg?200}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/escritorio_gv5_a.jpg" width="200" />
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/escritorio_gv5_b.jpg" width="200" />
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/0326-escritorio.jpg" width="200" />
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/0328-escritorio.jpg" width="200" />
 
-{{01_01_1200_1024.jpg?200}}
-{{01_02_1200_1024.jpg?200}}
-{{01_03_1200_1024.jpg?200}}
-{{01_04_1200_1024.jpg?200}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/01_01_1200_1024.jpg" width="200" />
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/01_02_1200_1024.jpg" width="200" />
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/01_03_1200_1024.jpg" width="200" />
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/01_04_1200_1024.jpg" width="200" />
 
-{{01_05_1200_1024.jpg?200}}
-{{01_06_1200_1024.jpg?200}}
-{{01_07_1200_1024.jpg?200}}
-{{01_08_1200_1024.jpg?200}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/01_05_1200_1024.jpg" width="200" />
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/01_06_1200_1024.jpg" width="200" />
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/01_07_1200_1024.jpg" width="200" />
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/01_08_1200_1024.jpg" width="200" />
 
-{{01_09_1200_1024.jpg?200}}
-{{01_10_1200_1024.jpg?200}}
-{{01_11_1200_1024.jpg?200}}
-{{01_12_1200_1024.jpg?200}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/01_09_1200_1024.jpg" width="200" />
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/01_10_1200_1024.jpg" width="200" />
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/01_11_1200_1024.jpg" width="200" />
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/01_12_1200_1024.jpg" width="200" />
 
 #### Otras pantallas
 
-{{0326-arranque.jpg?200|}}
-{{0326-usplash.jpg?200|}}
-{{0326-splash_gnome.jpg?200|}}
-{{0326-login.jpg?200|}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/0326-arranque.jpg" width="200" />
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/0326-usplash.jpg" width="200" />
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/0326-splash_gnome.jpg" width="200" />
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/0326-login.jpg" width="200" />
 
 
-{{0328-usplash.jpg?200}}
-{{0328-arranque.jpg?200}}
-{{0328-splash_gnome.jpg?200}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/0328-usplash.jpg" width="200" />
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/0328-arranque.jpg" width="200" />
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/0328-splash_gnome.jpg" width="200" />
 
 
 
 #### Funda y CD
 
-{{fundas.jpg?300|}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/fundas.jpg" width="300" />
 
-{{0328-fundas.jpg?300}}{{0328-galleta.jpg?200}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/0328-fundas.jpg" width="300" /><img src="/guadalinex-archive/guadalinex-v5/wiki/media/0328-galleta.jpg" width="200" />
 
 
 
@@ -51,10 +51,10 @@
 
 #### Logotipos
 
-{{0328-logotipo_propuestas.jpg?300}}
-{{Logo_01_Variaciones.jpg?450}}
-{{muestra_06_03b.jpg?400}}
-{{logo_guadalinex_andatuz.jpg?600}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/0328-logotipo_propuestas.jpg" width="300" />
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/Logo_01_Variaciones.jpg" width="450" />
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/muestra_06_03b.jpg" width="400" />
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/logo_guadalinex_andatuz.jpg" width="600" />
 
 
 
@@ -63,9 +63,9 @@
 
 #### Fundas y Galletas finales
 
-{{fundas_gv5.jpg?600|}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/fundas_gv5.jpg" width="600" />
 
-{{galleta_disco_inicio.jpg?300|}} {{galleta_disco_opcional.jpg?300|}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/galleta_disco_inicio.jpg" width="300" /> <img src="/guadalinex-archive/guadalinex-v5/wiki/media/galleta_disco_opcional.jpg" width="300" />
 
 ### Definitivos
 

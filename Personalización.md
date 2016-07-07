@@ -9,7 +9,7 @@ Pero lo importante es que éstas suelen tener algunos elementos que afectarán a
 
 Todo esto se traduce en configuraciones en las aplicaciones. Así que el siguiente paso es instalar una distro base1, instalar las aplicaciones que previamente seleccionamos y aplicarle los cambios necesarios en sus configuraciones. 
 
-{{ curso-distribuciones:01_personalizacion_01.png?600x260 |Figura 2: Aplicar y extraer configuraciones}}
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/curso-distribuciones/01_personalizacion_01.png" height="260 " width="600" alt="Figura 2: Aplicar y extraer configuraciones" title="Figura 2: Aplicar y extraer configuraciones" />
 
  
 A partir de aquí, durante esta fase, sólo nos quedará extraer esas configuraciones y agruparlas tal y como hicimos con las aplicaciones.

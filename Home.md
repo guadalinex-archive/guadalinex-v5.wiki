@@ -1,7 +1,7 @@
 
 Este es el sitio donde desarrollamos la quinta edición de Guadalinex (nombre clave _Lobo_).
 
-[[http://forja.guadalinex.org/webs/guadalinexv5/lib/exe/fetch.php?media=lobotux.pdf|{{ lobotux.jpg?300}}]]
+[[http://forja.guadalinex.org/webs/guadalinexv5/lib/exe/fetch.php?media=lobotux.pdf|<img src="/guadalinex-archive/guadalinex-v5/wiki/media/lobotux.jpg" width="300" />]]
 
 
 Tareas:

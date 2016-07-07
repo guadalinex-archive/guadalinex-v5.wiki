@@ -45,5 +45,5 @@ El script "/init" (dentro del "initramfs") es el primero en ejecutarse al cargar
 
 Y su forma de funcionar es análoga al propio "init" de un sistema GNU/Linux normal. Es decir, va ejecutando scripts por niveles, estando éstos distribuidos en directorios.
 
-{{ curso-distribuciones:03_sistema_live_03.png |Secuencia de ejecución del "init", dentro del "initramfs"}} 
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/curso-distribuciones/03_sistema_live_03.png" alt="Secuencia de ejecución del "init", dentro del "initramfs"" title="Secuencia de ejecución del "init", dentro del "initramfs"" /> 
 
