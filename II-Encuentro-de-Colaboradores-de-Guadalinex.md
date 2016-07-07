@@ -36,9 +36,9 @@ El formato de las sesiones de trabajo será muy parecido a un foro donde todo el
 
 # Programa
 
-[[Programa_de_actividades|Programa]]
+[[Programa|programa_de_actividades]]
 
-[[Programa|Mesas de trabajo]]
+[[Mesas de trabajo |sesiones-de-trabajo]]
 
 
 
