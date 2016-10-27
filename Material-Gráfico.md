@@ -52,7 +52,7 @@
 #### Logotipos
 
 <img src="/guadalinex-archive/guadalinex-v5/wiki/media/0328-logotipo_propuestas.jpg" width="300" />
-<img src="/guadalinex-archive/guadalinex-v5/wiki/media/Logo_01_Variaciones.jpg" width="450" />
+<img src="/guadalinex-archive/guadalinex-v5/wiki/media/logo_01_variaciones.jpg" width="450" />
 <img src="/guadalinex-archive/guadalinex-v5/wiki/media/muestra_06_03b.jpg" width="400" />
 <img src="/guadalinex-archive/guadalinex-v5/wiki/media/logo_guadalinex_andatuz.jpg" width="600" />
 
