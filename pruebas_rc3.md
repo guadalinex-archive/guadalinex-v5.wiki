@@ -2,6 +2,7 @@
 
 #### Arranque en modo Live 
 | Elemento a probar | RC3 | Comentarios |
+|-------------------|-----|-------------|
 | ¿ El CD/DVD arranca ? | SI | Desde CD y USB  |
 | ¿ Aparece algún mensaje de error durante la pantalla de inicio gráfica (<em>splash</em>) ? | NO|  |
 | ¿ Llega a verse bien el escritorio? | SI |  |
@@ -244,7 +245,7 @@
 ##### Tabla Pruebas de instalación 
 
 |Situación previa del sistema | ¿Instala? | Comentarios |
-|--|--|--|
+|-----------------------------|-----------|-------------|
 |Windows XP en todo el disco| SI | Redimensiona gráficamente la partición.|
 |Windows Vista en todo el disco | SI | Redimensiona gráficamente la partición.|
 |Windows XP + Espacio vacío | SI | Da la opción de redimensionar la partición de windows gráficamente.|
