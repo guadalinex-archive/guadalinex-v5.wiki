@@ -29,7 +29,7 @@ Podemos encontrar información más completa sobre en el proyecto [[Freedesktop|
       X-Ubuntu-Gettext-Domain=gnome-menus
     ```
 
-  * Los ".directory" son los que configuran la apariencia (icono, nombre que aparece, traducciones, etc) y configuración de un menú o submenú, pero para las entradas de las aplicaciones se usa el ".desktop", que es el mismo que sirve para poner "lanzadores" de aplicaciones en el escritorio o el panel. Estos archivos podremos encontrarlos en el directorio "/usr/share/applications/" y podremos encontrar mas documentación sobre su formato y uso en la especificación [[http://standards.freedesktop.org/desktop-entry-spec/latest/|oficial]].
+  * Los ".directory" son los que configuran la apariencia (icono, nombre que aparece, traducciones, etc) y configuración de un menú o submenú, pero para las entradas de las aplicaciones se usa el ".desktop", que es el mismo que sirve para poner "lanzadores" de aplicaciones en el escritorio o el panel. Estos archivos podremos encontrarlos en el directorio "/usr/share/applications/" y podremos encontrar mas documentación sobre su formato y uso en la especificación [oficial](http://standards.freedesktop.org/desktop-entry-spec/latest/).
 Pero mostraremos un ejemplo, de todas formas:
 ```
   [Desktop Entry]
